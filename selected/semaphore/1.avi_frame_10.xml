@@ -1,0 +1,27 @@
+ <annotation>
+    <folder>stop_signs</folder>
+    <filename>1.avi_frame_10.jpg</filename>
+    <path>/home/raul/Projects/MobileNet/selected/semaphore</path>
+    <source>
+        <database>Unknown</database>
+    </source>
+    <size>
+        <width>320</width>
+        <height>320</height>
+        <depth>3</depth>
+    </size>
+    <segmented>0</segmented>
+    <object>
+        <name>semaphore</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>687</xmin>
+            <ymin>148</ymin>
+            <xmax>747</xmax>
+            <ymax>276</ymax>
+        </bndbox>
+    </object>
+</annotation>
+    
