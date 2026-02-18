@@ -1,0 +1,27 @@
+ <annotation>
+    <folder>stop_signs</folder>
+    <filename>4.mp4_frame_84.jpg</filename>
+    <path>C:\Users\caram\Desktop\MobileNet_TrainingData\selected\crosswalk_sign</path>
+    <source>
+        <database>Unknown</database>
+    </source>
+    <size>
+        <width>320</width>
+        <height>320</height>
+        <depth>3</depth>
+    </size>
+    <segmented>0</segmented>
+    <object>
+        <name>crosswalk</name>
+        <pose>Unspecified</pose>
+        <truncated>0</truncated>
+        <difficult>0</difficult>
+        <bndbox>
+            <xmin>218</xmin>
+            <ymin>39</ymin>
+            <xmax>238</xmax>
+            <ymax>53</ymax>
+        </bndbox>
+    </object>
+</annotation>
+    

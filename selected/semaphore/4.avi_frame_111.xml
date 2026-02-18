@@ -1,7 +1,7 @@
  <annotation>
     <folder>stop_signs</folder>
     <filename>4.avi_frame_111.jpg</filename>
-    <path>/home/raul/Projects/MobileNet/selected/semaphore</path>
+    <path>C:\Users\caram\Desktop\MobileNet_TrainingData\selected\semaphore</path>
     <source>
         <database>Unknown</database>
     </source>
@@ -17,10 +17,10 @@
         <truncated>0</truncated>
         <difficult>0</difficult>
         <bndbox>
-            <xmin>1328</xmin>
-            <ymin>348</ymin>
-            <xmax>1403</xmax>
-            <ymax>531</ymax>
+            <xmin>1351</xmin>
+            <ymin>367</ymin>
+            <xmax>1384</xmax>
+            <ymax>475</ymax>
         </bndbox>
     </object>
 </annotation>
